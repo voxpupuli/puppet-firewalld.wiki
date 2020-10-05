@@ -4,12 +4,12 @@ It is a bit tricky.
 
 Here is a working example.
 
-
 # 2 zones.
   * public
   * monitoring for Nagios 
 
 # YAML
+
 ```
 firewalld::ensure: present
 firewalld::services:
