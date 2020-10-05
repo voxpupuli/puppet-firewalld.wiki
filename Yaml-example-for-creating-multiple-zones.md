@@ -9,7 +9,7 @@ Here is a working example.
   * public
   * monitoring for Nagios 
 
-#YAML
+# YAML
 ```
 firewalld::ensure: present
 firewalld::services:
