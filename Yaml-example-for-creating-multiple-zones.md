@@ -16,7 +16,7 @@ firewalld::services:
     ensure: present
     service: nrpe
     zone: monitoring
-  ssh: 
+  ssh_public: 
     ensure: present
     service: ssh
     zone: public
