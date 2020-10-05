@@ -4,6 +4,11 @@ It is a bit tricky.
 
 Here is a working example.
 
+
+2 zones.
+  A) public
+  B) monitoring for Nagios 
+
 YAML
 ```
 firewalld::ensure: present
