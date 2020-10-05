@@ -1,10 +1,10 @@
-You can use Yaml to manage multiple zones.
+# You can use Yaml to manage multiple zones.
 
 It is a bit tricky.
 
 Here is a working example.
 
-# 2 zones.
+# 2 zones
   * public
   * monitoring for Nagios 
 
