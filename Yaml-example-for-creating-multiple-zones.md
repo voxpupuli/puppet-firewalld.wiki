@@ -5,11 +5,11 @@ It is a bit tricky.
 Here is a working example.
 
 
-2 zones.
-  A) public
-  B) monitoring for Nagios 
+# 2 zones.
+  * public
+  * monitoring for Nagios 
 
-YAML
+#YAML
 ```
 firewalld::ensure: present
 firewalld::services:
